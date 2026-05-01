@@ -1,6 +1,6 @@
 # Hajnady — Architecture Practice Billing
 
-**[Live site](https://timihaji.github.io/Architecture-Invocing-App-II/)**
+**[Live site](https://timihaji.github.io/architecture-invocing-app-II/)**
 
 Invoice and project management tool for a solo architecture practice. Redesigned with a Swiss/editorial aesthetic — three visual variations, four PDF invoice templates, and a hero invoice drafting flow.
 
